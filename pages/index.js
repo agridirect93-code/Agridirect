@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabaseClient";
-import { MessageCircle, Search } from "lucide-react";
+
 
 const TREILLIS = "#3c4726";
 const CREAM = "#faf6ef";
